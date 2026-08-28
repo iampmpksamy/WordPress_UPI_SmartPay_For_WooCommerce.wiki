@@ -1,0 +1,1 @@
+Welcome to the WordPress_UPI_SmartPay_For_WooCommerce wiki!
